@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MDA6003 期末複習，按週翻考點、練單選、回顧錯題。">
+<title>MDA6003 · 期末複習站</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="searchFold.js"></script>
+<script defer src="cards.js"></script>
+<script defer src="questions.js"></script>
+<script defer src="app.js"></script>
+<script defer src="exam.js"></script>
+<script defer src="short-questions.js"></script>
+<script defer src="short-practice.js"></script>
+<script defer src="match-data.js"></script>
+<script defer src="matching.js"></script>
+</head>
+<body>
+<header class="shell"><strong>MDA6003<span> / </span>複習站</strong><nav aria-label="複習方式"><button data-page="search">搜尋考點</button><button data-page="cards">考點卡片</button><button data-page="quiz">選擇題</button><button data-page="exam">模擬考試</button><button data-page="short">簡答題</button><button data-page="match">配對練習</button><button data-page="wrong">錯題本</button></nav></header>
+<main class="shell">
+<nav class="course-switch" aria-label="切換科目"><span>切換科目</span><a href="index.html" aria-current="page">MDA6003 · 新媒體與人工智慧</a><a href="mda6001/index.html">MDA6001 · 應用傳播學研究</a></nav>
+<section class="hero" aria-labelledby="headline">
+<div><p class="course">新媒體與人工智能的心理學視角</p><h1 id="headline">期末複習站</h1><p>先回想，再翻卡。遇到容易混淆的概念，就用一道題檢驗自己。</p><button id="start" class="accent">開始模擬考試</button></div>
+<dl aria-label="複習進度"><div><dt>已掌握考點</dt><dd id="known"></dd></div><div><dt>已答對題目</dt><dd id="solved"></dd></div><div><dt>待回練錯題</dt><dd id="missed"></dd></div></dl>
+</section>
+<form id="find-topic" class="search-bar" role="search">
+<label for="topic-query">搜尋考點</label>
+<div class="search-controls"><input id="topic-query" name="query" type="search" placeholder="例如：麥克盧漢、McLuhan、TAM" maxlength="120"><button class="primary" type="submit">搜尋</button></div>
+</form>
+<section id="desk" class="desk" aria-label="複習區"></section>
+</main>
+<footer class="shell">根據《MDA6003 期末考點整理》製作 · 學習進度保存在當前瀏覽器</footer>
+</body>
+</html>
